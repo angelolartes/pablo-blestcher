@@ -7,11 +7,11 @@
     <!-- Meta etiquetas para vista previa en redes y WhatsApp -->
     <meta property="og:title" content="Pablo Blestcher | Coaching Empresarial & Liderazgo">
     <meta property="og:description" content="Acompaño a líderes y equipos a potenciar su rendimiento y alcanzar resultados extraordinarios.">
-    <meta property="og:image" content="https://i.postimg.cc/YC8SZsTr/foto-de-pablo.jpg">
+    <meta property="og:image" content="https://i.postimg.cc/YC8SZsTr/foto-pablo.jpg">
     <meta property="og:type" content="website">
     <title>Coach Empresarial en Buenos Aires | Pablo Blestcher - Coaching Individual y Empresarial</title>
     <!-- Favicon -->
-    <link rel="icon" type="image/png" href="https://i.postimg.cc/wyg31kb4/Chat-GPT-Image-10-ago-2026-19-54-18.png">
+    <link rel="icon" type="image/png" href="https://i.postimg.cc/XqnLqc3j/Gemini-Generated-Image-c021935ab978fd7a.png">
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- FontAwesome Icons -->
@@ -19,7 +19,7 @@
     <!-- Google Fonts: Plus Jakarta Sans + Playfair Display -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <script>
         tailwind.config = {
             theme: {
@@ -29,37 +29,56 @@
                         serif: ['Playfair Display', 'serif'],
                     },
                     colors: {
-                        obsidian: '#070b14',
-                        navy: '#0f172a',
+                        espresso: '#0B0907',
+                        charcoal: '#16120E',
+                        ivory: '#FAF8F5',
+                        sand: '#F3EFE8',
+                        gold: {
+                            50: '#FBF7EC',
+                            100: '#F5EBD0',
+                            200: '#EAD49B',
+                            300: '#DFBA66',
+                            400: '#D4AF37',
+                            500: '#B89028',
+                            600: '#96701C',
+                        }
                     }
                 }
             }
         }
     </script>
     <style>
-        /* Barra de progreso superior */
+        /* Barra de progreso superior en oro */
         #scroll-progress {
             position: fixed;
             top: 0;
             left: 0;
             height: 3px;
             width: 0%;
-            background: linear-gradient(90deg, #3b82f6, #60a5fa, #f59e0b);
+            background: linear-gradient(90deg, #96701C, #D4AF37, #F5EBD0, #D4AF37);
             z-index: 70;
             transition: width 0.1s ease-out;
         }
 
-        /* Fondo con grilla sutil */
+        /* Fondo oscuro con grilla dorada muy sutil */
         .bg-grid-dark {
             background-image: 
-                linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
-                linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+                linear-gradient(to right, rgba(212, 175, 55, 0.05) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(212, 175, 55, 0.05) 1px, transparent 1px);
             background-size: 48px 48px;
         }
 
-        /* Texto con degradado animado */
+        /* Degradado dorado metálico para botones y cinta */
+        .bg-gold-metallic {
+            background: linear-gradient(135deg, #F3D578 0%, #D4AF37 50%, #A97D1E 100%);
+        }
+        .bg-gold-metallic:hover {
+            background: linear-gradient(135deg, #F8E29B 0%, #DFBA66 50%, #B89028 100%);
+        }
+
+        /* Texto con degradado dorado animado */
         .animated-gradient-text {
-            background: linear-gradient(90deg, #60a5fa, #e2e8f0, #fbbf24, #60a5fa);
+            background: linear-gradient(90deg, #DFBA66, #FAF8F5, #D4AF37, #F3D578, #DFBA66);
             background-size: 250% auto;
             -webkit-background-clip: text;
             background-clip: text;
@@ -70,7 +89,7 @@
             to { background-position: 250% center; }
         }
 
-        /* Luces aurora flotantes */
+        /* Luces aurora cálidas flotantes */
         @keyframes auroraMove {
             0%, 100% { transform: translate(0, 0) scale(1); }
             33% { transform: translate(30px, -25px) scale(1.08); }
@@ -151,10 +170,10 @@
 
         /* Navbar flotante al hacer scroll */
         .nav-scrolled {
-            background: rgba(7, 11, 20, 0.88) !important;
+            background: rgba(11, 9, 7, 0.90) !important;
             backdrop-filter: blur(16px);
-            border-color: rgba(255, 255, 255, 0.12) !important;
-            box-shadow: 0 12px 32px -10px rgba(0, 0, 0, 0.45);
+            border-color: rgba(212, 175, 55, 0.25) !important;
+            box-shadow: 0 12px 32px -10px rgba(0, 0, 0, 0.6);
         }
 
         @media (prefers-reduced-motion: reduce) {
@@ -167,65 +186,65 @@
         }
     </style>
 </head>
-<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-blue-600 selection:text-white overflow-x-hidden">
+<body class="bg-ivory text-stone-800 font-sans antialiased selection:bg-gold-400 selection:text-espresso overflow-x-hidden">
 
     <!-- Barra de progreso -->
     <div id="scroll-progress"></div>
 
     <!-- Header / Navbar Flotante -->
     <header class="fixed top-0 left-0 right-0 z-50 px-3 sm:px-6 pt-3 transition-all duration-300">
-        <div id="main-nav" class="max-w-7xl mx-auto rounded-2xl bg-obsidian/60 backdrop-blur-md border border-white/10 text-white transition-all duration-300 px-4 sm:px-6">
+        <div id="main-nav" class="max-w-7xl mx-auto rounded-2xl bg-espresso/70 backdrop-blur-md border border-gold-400/20 text-white transition-all duration-300 px-4 sm:px-6">
             <div class="flex items-center justify-between h-16 md:h-20">
                 
                 <!-- Logo / Name -->
                 <div class="flex items-center space-x-3 cursor-pointer group" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
                     <img 
-                        src="https://i.postimg.cc/k5sYg5L4/123456789.jpg" 
+                        src="https://i.postimg.cc/XqnLqc3j/Gemini-Generated-Image-c021935ab978fd7a.png" 
                         alt="Logo Coaching Empresarial" 
-                        class="w-10 h-10 md:w-11 md:h-11 rounded-full object-cover border-2 border-white/20 group-hover:border-blue-400 transition-all duration-300 group-hover:scale-105"
+                        class="w-10 h-10 md:w-12 md:h-12 rounded-full object-cover border-2 border-gold-400/50 group-hover:border-gold-300 transition-all duration-300 group-hover:scale-105 shadow-md shadow-gold-500/20"
                     />
                     <div>
-                        <span class="text-lg md:text-xl font-bold tracking-tight block text-white leading-none">Pablo Blestcher</span>
-                        <span class="text-[10px] md:text-xs text-blue-300/90 font-medium tracking-widest uppercase">Crecimiento y bienestar</span>
+                        <span class="font-serif text-lg md:text-xl font-bold tracking-wide block text-ivory leading-none">Pablo Blestcher</span>
+                        <span class="text-[10px] md:text-xs text-gold-300 font-medium tracking-widest uppercase">Crecimiento y bienestar</span>
                     </div>
                 </div>
 
                 <!-- Desktop Menu -->
-                <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-300">
-                    <a href="#inicio" class="hover:text-white transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-blue-400 hover:after:w-full after:transition-all">Inicio</a>
-                    <a href="#sobre-mi" class="hover:text-white transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-blue-400 hover:after:w-full after:transition-all">Sobre Mí</a>
-                    <a href="#servicios" class="hover:text-white transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-blue-400 hover:after:w-full after:transition-all">Servicios</a>
-                    <a href="#testimonios" class="hover:text-white transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-blue-400 hover:after:w-full after:transition-all">Testimonios</a>
+                <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-stone-300">
+                    <a href="#inicio" class="hover:text-gold-300 transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-gold-400 hover:after:w-full after:transition-all">Inicio</a>
+                    <a href="#sobre-mi" class="hover:text-gold-300 transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-gold-400 hover:after:w-full after:transition-all">Sobre Mí</a>
+                    <a href="#servicios" class="hover:text-gold-300 transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-gold-400 hover:after:w-full after:transition-all">Servicios</a>
+                    <a href="#testimonios" class="hover:text-gold-300 transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-gold-400 hover:after:w-full after:transition-all">Testimonios</a>
                 </nav>
 
                 <!-- CTA Button Desktop -->
                 <div class="hidden md:flex items-center">
-                    <a href="campo_de_coach.html" class="bg-white hover:bg-blue-50 text-obsidian px-5 py-2.5 rounded-full font-bold text-sm shadow-lg shadow-white/10 transition-all duration-300 transform hover:-translate-y-0.5 flex items-center gap-2">
-                        <i class="fa-solid fa-graduation-cap text-blue-600"></i>
+                    <a href="campo_de_coach.html" class="bg-gold-metallic text-espresso px-5 py-2.5 rounded-full font-extrabold text-sm shadow-lg shadow-gold-500/25 transition-all duration-300 transform hover:-translate-y-0.5 flex items-center gap-2">
+                        <i class="fa-solid fa-graduation-cap text-espresso"></i>
                         <span>Campo de Coach</span>
                     </a>
                 </div>
 
                 <!-- Mobile Menu Button -->
                 <div class="md:hidden">
-                    <button id="mobile-menu-btn" class="p-2 rounded-lg text-slate-200 hover:text-white hover:bg-white/10 focus:outline-none">
+                    <button id="mobile-menu-btn" class="p-2 rounded-lg text-gold-200 hover:text-white hover:bg-white/10 focus:outline-none">
                         <i class="fa-solid fa-bars text-xl" id="menu-icon"></i>
                     </button>
                 </div>
             </div>
 
             <!-- Mobile Menu Dropdown -->
-            <div id="mobile-menu" class="hidden md:hidden border-t border-white/10 pb-5 pt-3 space-y-2">
-                <a href="#inicio" class="block px-3 py-2 rounded-lg text-slate-200 hover:bg-white/10 hover:text-white font-medium text-base mobile-link">Inicio</a>
-                <a href="#sobre-mi" class="block px-3 py-2 rounded-lg text-slate-200 hover:bg-white/10 hover:text-white font-medium text-base mobile-link">Sobre Mí</a>
-                <a href="#servicios" class="block px-3 py-2 rounded-lg text-slate-200 hover:bg-white/10 hover:text-white font-medium text-base mobile-link">Servicios</a>
-                <a href="#testimonios" class="block px-3 py-2 rounded-lg text-slate-200 hover:bg-white/10 hover:text-white font-medium text-base mobile-link">Testimonios</a>
+            <div id="mobile-menu" class="hidden md:hidden border-t border-gold-400/15 pb-5 pt-3 space-y-2">
+                <a href="#inicio" class="block px-3 py-2 rounded-lg text-stone-200 hover:bg-white/10 hover:text-gold-300 font-medium text-base mobile-link">Inicio</a>
+                <a href="#sobre-mi" class="block px-3 py-2 rounded-lg text-stone-200 hover:bg-white/10 hover:text-gold-300 font-medium text-base mobile-link">Sobre Mí</a>
+                <a href="#servicios" class="block px-3 py-2 rounded-lg text-stone-200 hover:bg-white/10 hover:text-gold-300 font-medium text-base mobile-link">Servicios</a>
+                <a href="#testimonios" class="block px-3 py-2 rounded-lg text-stone-200 hover:bg-white/10 hover:text-gold-300 font-medium text-base mobile-link">Testimonios</a>
                 
-                <div class="border-t border-white/10 my-3 pt-3 space-y-2.5">
-                    <a href="campo_de_coach.html" class="block text-center bg-white text-obsidian font-bold py-3 px-4 rounded-xl shadow-md mobile-link">
-                        <i class="fa-solid fa-graduation-cap mr-2 text-blue-600"></i>Ir al Campo de Coach
+                <div class="border-t border-gold-400/15 my-3 pt-3 space-y-2.5">
+                    <a href="campo_de_coach.html" class="block text-center bg-gold-metallic text-espresso font-extrabold py-3 px-4 rounded-xl shadow-md mobile-link">
+                        <i class="fa-solid fa-graduation-cap mr-2"></i>Ir al Campo de Coach
                     </a>
-                    <a href="#contacto" class="block text-center border border-white/25 text-white hover:bg-white/10 font-semibold py-3 px-4 rounded-xl mobile-link">
+                    <a href="#contacto" class="block text-center border border-gold-400/40 text-gold-200 hover:bg-white/10 font-semibold py-3 px-4 rounded-xl mobile-link">
                         Agendar Diagnóstico
                     </a>
                 </div>
@@ -233,68 +252,68 @@
         </div>
     </header>
 
-    <!-- Hero Section (Dark Modern Executive) -->
-    <section id="inicio" class="pt-32 pb-20 md:pt-40 md:pb-28 bg-obsidian bg-grid-dark text-white relative overflow-hidden">
-        <!-- Aurora Glows -->
-        <div class="absolute -top-24 -left-24 w-[520px] h-[520px] bg-blue-600/25 rounded-full blur-[120px] pointer-events-none animate-aurora"></div>
-        <div class="absolute bottom-0 right-0 w-[420px] h-[420px] bg-amber-500/15 rounded-full blur-[110px] pointer-events-none animate-aurora-delayed"></div>
+    <!-- Hero Section (Dark Espresso & Metallic Gold) -->
+    <section id="inicio" class="pt-32 pb-20 md:pt-40 md:pb-28 bg-espresso bg-grid-dark text-white relative overflow-hidden">
+        <!-- Aurora Glows Cálidos -->
+        <div class="absolute -top-24 -left-24 w-[540px] h-[540px] bg-gold-500/20 rounded-full blur-[130px] pointer-events-none animate-aurora"></div>
+        <div class="absolute bottom-0 right-0 w-[440px] h-[440px] bg-amber-700/20 rounded-full blur-[120px] pointer-events-none animate-aurora-delayed"></div>
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="grid md:grid-cols-12 gap-12 items-center">
                 
                 <!-- Hero Content -->
                 <div class="md:col-span-7 text-center md:text-left">
-                    <div class="reveal inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/5 border border-white/15 text-blue-200 text-xs sm:text-sm font-medium mb-6 backdrop-blur-sm">
+                    <div class="reveal inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-gold-400/10 border border-gold-400/30 text-gold-200 text-xs sm:text-sm font-medium mb-6 backdrop-blur-sm">
                         <span class="relative flex h-2.5 w-2.5">
-                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
-                            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-blue-500"></span>
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-gold-300 opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-gold-400"></span>
                         </span>
                         Coaching Individual – Empresarial – Formación Profesional en Coaching
                     </div>
 
-                    <h1 class="reveal delay-100 text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.1] mb-6">
+                    <h1 class="reveal delay-100 text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-ivory leading-[1.1] mb-6">
                         Acompaño a personas, líderes, equipos y organizaciones en su <span class="animated-gradient-text block sm:inline">CRECIMIENTO Y BIENESTAR.</span>
                     </h1>
 
-                    <p class="reveal delay-200 text-lg sm:text-xl text-slate-300 mb-9 max-w-2xl leading-relaxed">
+                    <p class="reveal delay-200 text-lg sm:text-xl text-stone-300 mb-9 max-w-2xl leading-relaxed">
                         Formo Coaches profesionales de Alto Nivel.
                     </p>
                     
                     <div class="reveal delay-300 flex flex-col sm:flex-row flex-wrap gap-3.5 justify-center md:justify-start">
-                        <a href="#contacto" class="group bg-blue-600 hover:bg-blue-500 text-white px-7 py-4 rounded-xl font-bold text-sm sm:text-base shadow-lg shadow-blue-600/30 hover:shadow-blue-500/40 hover:-translate-y-0.5 transition-all duration-300 text-center flex items-center justify-center gap-2">
+                        <a href="#contacto" class="group bg-gold-metallic text-espresso px-7 py-4 rounded-xl font-extrabold text-sm sm:text-base shadow-lg shadow-gold-500/25 hover:shadow-gold-400/40 hover:-translate-y-0.5 transition-all duration-300 text-center flex items-center justify-center gap-2">
                             <span>Agendar Llamada Estratégica</span>
                             <i class="fa-solid fa-arrow-right text-sm transition-transform duration-300 group-hover:translate-x-1"></i>
                         </a>
-                        <a href="#sobre-mi" class="border border-white/20 hover:border-white/40 bg-white/5 hover:bg-white/10 text-white px-6 py-4 rounded-xl font-semibold text-sm sm:text-base hover:-translate-y-0.5 transition-all duration-300 text-center flex items-center justify-center gap-2 backdrop-blur-sm">
-                            <i class="fa-regular fa-user text-blue-300"></i>
+                        <a href="#sobre-mi" class="border border-gold-400/30 hover:border-gold-300 bg-white/5 hover:bg-white/10 text-ivory px-6 py-4 rounded-xl font-semibold text-sm sm:text-base hover:-translate-y-0.5 transition-all duration-300 text-center flex items-center justify-center gap-2 backdrop-blur-sm">
+                            <i class="fa-regular fa-user text-gold-300"></i>
                             <span>Conocer mi Historia</span>
                         </a>
-                        <a href="#servicios" class="group border border-white/15 bg-white text-obsidian hover:bg-slate-100 px-7 py-4 rounded-xl font-bold text-sm sm:text-base shadow-lg hover:-translate-y-0.5 transition-all duration-300 text-center flex items-center justify-center gap-2">
+                        <a href="#servicios" class="group border border-white/15 bg-ivory text-espresso hover:bg-gold-50 px-7 py-4 rounded-xl font-bold text-sm sm:text-base shadow-lg hover:-translate-y-0.5 transition-all duration-300 text-center flex items-center justify-center gap-2">
                             <span>Conoce mis Servicios</span>
                             <i class="fa-solid fa-arrow-right text-sm transition-transform duration-300 group-hover:translate-x-1"></i>
                         </a>
                     </div>
                 </div>
 
-                <!-- Hero Image Card (Glassmorphism Dark) -->
+                <!-- Hero Image Card (Glassmorphism Dark Espresso & Gold) -->
                 <div class="md:col-span-5 flex justify-center reveal-scale delay-200">
                     <div class="relative w-full max-w-md group">
-                        <!-- Glow border -->
-                        <div class="absolute -inset-1 bg-gradient-to-tr from-blue-500/50 via-slate-400/20 to-amber-400/40 rounded-3xl blur-md opacity-60 group-hover:opacity-100 transition-opacity duration-500"></div>
+                        <!-- Glow border dorado -->
+                        <div class="absolute -inset-1 bg-gradient-to-tr from-gold-500/60 via-gold-200/25 to-amber-600/50 rounded-3xl blur-md opacity-60 group-hover:opacity-100 transition-opacity duration-500"></div>
 
-                        <div class="relative bg-slate-900/90 backdrop-blur-xl border border-white/15 rounded-3xl overflow-hidden shadow-2xl transition-transform duration-500 group-hover:-translate-y-1.5">
+                        <div class="relative bg-charcoal/95 backdrop-blur-xl border border-gold-400/25 rounded-3xl overflow-hidden shadow-2xl transition-transform duration-500 group-hover:-translate-y-1.5">
                             <div class="overflow-hidden relative">
                                 <img src="https://i.postimg.cc/YC8SZsTr/foto-de-pablo.jpg" 
                                      alt="Pablo Blestcher - Business Coach" 
                                      class="w-full h-96 object-cover object-top transition-transform duration-700 group-hover:scale-105"
-                                     onerror="this.src='https://placehold.co/600x800/1e293b/ffffff?text=Coach+Profesional'">
-                                <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent"></div>
+                                     onerror="this.src='https://placehold.co/600x800/16120e/d4af37?text=Coach+Profesional'">
+                                <div class="absolute inset-0 bg-gradient-to-t from-charcoal via-transparent to-transparent"></div>
                             </div>
                             
                             <div class="p-6 -mt-8 relative z-10">
                                 <div class="flex items-center justify-between mb-2">
-                                    <h3 class="font-bold text-white text-xl">Pablo Blestcher</h3>
-                                    <div class="flex gap-1 text-amber-400 text-xs bg-white/5 px-2.5 py-1 rounded-full border border-white/10">
+                                    <h3 class="font-serif font-bold text-ivory text-2xl tracking-wide">Pablo Blestcher</h3>
+                                    <div class="flex gap-1 text-gold-400 text-xs bg-gold-400/10 px-2.5 py-1 rounded-full border border-gold-400/25">
                                         <i class="fa-solid fa-star"></i>
                                         <i class="fa-solid fa-star"></i>
                                         <i class="fa-solid fa-star"></i>
@@ -302,12 +321,12 @@
                                         <i class="fa-solid fa-star"></i>
                                     </div>
                                 </div>
-                                <div class="space-y-1.5 text-xs text-blue-200/90 font-medium">
+                                <div class="space-y-1.5 text-xs text-gold-200/90 font-medium">
                                     <p>• Coach ontológico y Sistémico – Especializado en Neurociencias, PNL y Eneagrama.</p>
                                     <p>• Coach organizacional y ejecutivo - Especializado en liderazgo, gestión de equipos, cultura y resultados.</p>
                                     <p>• Formador de Coaches profesionales de Alto Nivel.</p>
                                 </div>
-                                <p class="font-serif italic text-sm text-slate-300 mt-4 pt-3 border-t border-white/10">
+                                <p class="font-serif italic text-sm text-stone-300 mt-4 pt-3 border-t border-gold-400/15">
                                     “¡Hay un modo de ser que tienes disponible, que hace que lo que quieres que pase, quiera también pasar contigo!”
                                 </p>
                             </div>
@@ -319,89 +338,89 @@
         </div>
     </section>
 
-    <!-- Cinta en movimiento continuo (Marquee) -->
-    <div class="bg-blue-600 text-white py-3.5 border-y border-blue-500/40 relative z-20">
+    <!-- Cinta en movimiento continuo (Marquee Dorado Metálico) -->
+    <div class="bg-gold-metallic text-espresso py-3.5 border-y border-gold-300/60 relative z-20 shadow-md">
         <div class="marquee-wrapper">
-            <div class="marquee-track items-center text-xs sm:text-sm font-bold uppercase tracking-widest">
-                <span class="flex items-center gap-3"><i class="fa-solid fa-sparkles text-amber-300"></i> Coaching Ontológico</span>
+            <div class="marquee-track items-center text-xs sm:text-sm font-extrabold uppercase tracking-widest">
+                <span class="flex items-center gap-3"><i class="fa-solid fa-sparkles text-espresso/80"></i> Coaching Ontológico</span>
                 <span class="opacity-40">•</span>
-                <span class="flex items-center gap-3"><i class="fa-solid fa-sparkles text-amber-300"></i> Liderazgo Ejecutivo</span>
+                <span class="flex items-center gap-3"><i class="fa-solid fa-sparkles text-espresso/80"></i> Liderazgo Ejecutivo</span>
                 <span class="opacity-40">•</span>
-                <span class="flex items-center gap-3"><i class="fa-solid fa-sparkles text-amber-300"></i> Cambio Cultural</span>
+                <span class="flex items-center gap-3"><i class="fa-solid fa-sparkles text-espresso/80"></i> Cambio Cultural</span>
                 <span class="opacity-40">•</span>
-                <span class="flex items-center gap-3"><i class="fa-solid fa-sparkles text-amber-300"></i> Neurociencias & PNL</span>
+                <span class="flex items-center gap-3"><i class="fa-solid fa-sparkles text-espresso/80"></i> Neurociencias & PNL</span>
                 <span class="opacity-40">•</span>
-                <span class="flex items-center gap-3"><i class="fa-solid fa-sparkles text-amber-300"></i> Eneagrama</span>
+                <span class="flex items-center gap-3"><i class="fa-solid fa-sparkles text-espresso/80"></i> Eneagrama</span>
                 <span class="opacity-40">•</span>
-                <span class="flex items-center gap-3"><i class="fa-solid fa-sparkles text-amber-300"></i> Formación Profesional</span>
+                <span class="flex items-center gap-3"><i class="fa-solid fa-sparkles text-espresso/80"></i> Formación Profesional</span>
                 <span class="opacity-40">•</span>
-                <span class="flex items-center gap-3"><i class="fa-solid fa-sparkles text-amber-300"></i> Team Building</span>
+                <span class="flex items-center gap-3"><i class="fa-solid fa-sparkles text-espresso/80"></i> Team Building</span>
                 <span class="opacity-40">•</span>
             </div>
-            <div class="marquee-track items-center text-xs sm:text-sm font-bold uppercase tracking-widest" aria-hidden="true">
-                <span class="flex items-center gap-3"><i class="fa-solid fa-sparkles text-amber-300"></i> Coaching Ontológico</span>
+            <div class="marquee-track items-center text-xs sm:text-sm font-extrabold uppercase tracking-widest" aria-hidden="true">
+                <span class="flex items-center gap-3"><i class="fa-solid fa-sparkles text-espresso/80"></i> Coaching Ontológico</span>
                 <span class="opacity-40">•</span>
-                <span class="flex items-center gap-3"><i class="fa-solid fa-sparkles text-amber-300"></i> Liderazgo Ejecutivo</span>
+                <span class="flex items-center gap-3"><i class="fa-solid fa-sparkles text-espresso/80"></i> Liderazgo Ejecutivo</span>
                 <span class="opacity-40">•</span>
-                <span class="flex items-center gap-3"><i class="fa-solid fa-sparkles text-amber-300"></i> Cambio Cultural</span>
+                <span class="flex items-center gap-3"><i class="fa-solid fa-sparkles text-espresso/80"></i> Cambio Cultural</span>
                 <span class="opacity-40">•</span>
-                <span class="flex items-center gap-3"><i class="fa-solid fa-sparkles text-amber-300"></i> Neurociencias & PNL</span>
+                <span class="flex items-center gap-3"><i class="fa-solid fa-sparkles text-espresso/80"></i> Neurociencias & PNL</span>
                 <span class="opacity-40">•</span>
-                <span class="flex items-center gap-3"><i class="fa-solid fa-sparkles text-amber-300"></i> Eneagrama</span>
+                <span class="flex items-center gap-3"><i class="fa-solid fa-sparkles text-espresso/80"></i> Eneagrama</span>
                 <span class="opacity-40">•</span>
-                <span class="flex items-center gap-3"><i class="fa-solid fa-sparkles text-amber-300"></i> Formación Profesional</span>
+                <span class="flex items-center gap-3"><i class="fa-solid fa-sparkles text-espresso/80"></i> Formación Profesional</span>
                 <span class="opacity-40">•</span>
-                <span class="flex items-center gap-3"><i class="fa-solid fa-sparkles text-amber-300"></i> Team Building</span>
+                <span class="flex items-center gap-3"><i class="fa-solid fa-sparkles text-espresso/80"></i> Team Building</span>
                 <span class="opacity-40">•</span>
             </div>
         </div>
     </div>
 
     <!-- Sobre Mí / Quién Soy -->
-    <section id="sobre-mi" class="py-24 bg-white relative">
+    <section id="sobre-mi" class="py-24 bg-ivory relative">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid lg:grid-cols-12 gap-12 items-start">
                 
                 <!-- QUIEN SOY -->
                 <div class="lg:col-span-5 space-y-6 reveal-left lg:sticky lg:top-28">
-                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 text-blue-700 text-xs font-bold uppercase tracking-wider border border-blue-100">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gold-100 text-gold-600 text-xs font-bold uppercase tracking-wider border border-gold-300/60">
                         ¿Quién Soy?
                     </div>
-                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight">
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-espresso tracking-tight leading-tight">
                         Hola, soy Pablo Blestcher. Un Soñador que Hace, y un Hacedor que Sueña.
                     </h2>
-                    <p class="text-slate-600 leading-relaxed text-base">
+                    <p class="text-stone-600 leading-relaxed text-base">
                         Me caracteriza la pasión y el compromiso con el desarrollo humano y corporativo.
                     </p>
-                    <p class="text-slate-600 leading-relaxed text-base">
+                    <p class="text-stone-600 leading-relaxed text-base">
                         Creo que la vida que queremos vivir es Posible y, que los resultados que todavía no hemos alcanzado requieren de una transformación personal que esté a la altura de nuestros más profundos deseos.
                     </p>
-                    <p class="text-slate-600 leading-relaxed text-base">
+                    <p class="text-stone-600 leading-relaxed text-base">
                         Trabajo con un enfoque creativo, disruptivo, desafiante, riguroso y efectivo, integrando Coaching, Neurociencias, PNL, Eneagrama y Configuraciones Sistémicas, acompañando a personas en procesos de transformación.
                     </p>
-                    <p class="text-slate-600 leading-relaxed text-base">
+                    <p class="text-stone-600 leading-relaxed text-base">
                         Además, en el ámbito corporativo integro Gestión del Cambio Cultural y Team Building, con Coaching Ejecutivo y Programas de Liderazgo de Alta Performance, aportando también capacitaciones de Venta y Negociación Productiva y Sustentable.
                     </p>
 
                     <!-- Bullet points -->
                     <div class="grid sm:grid-cols-2 gap-4 pt-2">
-                        <div class="flex items-start gap-3 bg-slate-50 p-3.5 rounded-xl border border-slate-100">
-                            <div class="w-7 h-7 rounded-lg bg-blue-600 text-white flex items-center justify-center shrink-0 font-bold text-xs mt-0.5">
+                        <div class="flex items-start gap-3 bg-white p-3.5 rounded-xl border border-gold-200/70 shadow-sm">
+                            <div class="w-7 h-7 rounded-lg bg-gold-metallic text-espresso flex items-center justify-center shrink-0 font-bold text-xs mt-0.5">
                                 <i class="fa-solid fa-check"></i>
                             </div>
-                            <h4 class="font-bold text-slate-900 text-sm">Tus “Imposibles” son mi mayor desafío.</h4>
+                            <h4 class="font-bold text-espresso text-sm">Tus “Imposibles” son mi mayor desafío.</h4>
                         </div>
 
-                        <div class="flex items-start gap-3 bg-slate-50 p-3.5 rounded-xl border border-slate-100">
-                            <div class="w-7 h-7 rounded-lg bg-blue-600 text-white flex items-center justify-center shrink-0 font-bold text-xs mt-0.5">
+                        <div class="flex items-start gap-3 bg-white p-3.5 rounded-xl border border-gold-200/70 shadow-sm">
+                            <div class="w-7 h-7 rounded-lg bg-gold-metallic text-espresso flex items-center justify-center shrink-0 font-bold text-xs mt-0.5">
                                 <i class="fa-solid fa-check"></i>
                             </div>
-                            <h4 class="font-bold text-slate-900 text-sm">El 100% de mis clientes manifiesta 100% de satisfacción.</h4>
+                            <h4 class="font-bold text-espresso text-sm">El 100% de mis clientes manifiesta 100% de satisfacción.</h4>
                         </div>
                     </div>
 
                     <div class="pt-3">
-                        <a href="#contacto" class="group inline-flex items-center gap-2 bg-obsidian hover:bg-blue-600 text-white px-6 py-3.5 rounded-xl font-bold text-sm transition-all duration-300 shadow-md">
+                        <a href="#contacto" class="group inline-flex items-center gap-2 bg-espresso hover:bg-charcoal text-gold-300 border border-gold-400/40 px-6 py-3.5 rounded-xl font-bold text-sm transition-all duration-300 shadow-md hover:shadow-lg">
                             <span>Conoce cómo puedo ayudarte</span>
                             <i class="fa-solid fa-arrow-right transition-transform duration-300 group-hover:translate-x-1"></i>
                         </a>
@@ -410,33 +429,33 @@
 
                 <!-- Right Column: Bento Values Cards Grid -->
                 <div class="lg:col-span-7 grid sm:grid-cols-2 gap-6">
-                    <div class="reveal delay-100 group p-7 bg-slate-50 hover:bg-white rounded-3xl border border-slate-200/80 hover:border-blue-300 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300">
-                        <div class="w-12 h-12 rounded-2xl bg-obsidian group-hover:bg-blue-600 text-white flex items-center justify-center text-xl mb-5 shadow-md transition-colors duration-300">
+                    <div class="reveal delay-100 group p-7 bg-white rounded-3xl border border-stone-200/80 hover:border-gold-400/70 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300">
+                        <div class="w-12 h-12 rounded-2xl bg-espresso group-hover:bg-gold-metallic text-gold-400 group-hover:text-espresso flex items-center justify-center text-xl mb-5 shadow-md transition-all duration-300">
                             <i class="fa-solid fa-compass"></i>
                         </div>
-                        <h3 class="font-bold text-slate-900 text-base xl:text-lg mb-2.5 whitespace-nowrap">Sesiones de Coaching 1 a 1</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed">
+                        <h3 class="font-bold text-espresso text-base xl:text-lg mb-2.5 whitespace-nowrap">Sesiones de Coaching 1 a 1</h3>
+                        <p class="text-sm text-stone-600 leading-relaxed">
                             Un proceso de coaching 1 a 1 es transformador. Puede cambiar la forma en la que te mirás y construís tu vida. Un espacio para observarte, reflexionar, elegir distinto y tomar acción desde una perspectiva expandida, descubriendo posibilidades que quizás hasta hoy nunca habías visto. “Nada cambió, yo cambié, todo cambió”
                         </p>
                     </div>
 
-                    <div class="reveal delay-200 group p-7 bg-slate-50 hover:bg-white rounded-3xl border border-slate-200/80 hover:border-blue-300 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300">
-                        <div class="w-12 h-12 rounded-2xl bg-obsidian group-hover:bg-blue-600 text-white flex items-center justify-center text-xl mb-5 shadow-md transition-colors duration-300">
+                    <div class="reveal delay-200 group p-7 bg-white rounded-3xl border border-stone-200/80 hover:border-gold-400/70 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300">
+                        <div class="w-12 h-12 rounded-2xl bg-espresso group-hover:bg-gold-metallic text-gold-400 group-hover:text-espresso flex items-center justify-center text-xl mb-5 shadow-md transition-all duration-300">
                             <i class="fa-solid fa-users"></i>
                         </div>
-                        <h3 class="font-bold text-slate-900 text-lg mb-2.5">Formación Profesional de Coaching de Alto nivel</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed">
+                        <h3 class="font-bold text-espresso text-lg mb-2.5">Formación Profesional de Coaching de Alto nivel</h3>
+                        <p class="text-sm text-stone-600 leading-relaxed">
                             Una formación para transformar tu manera de vivir y desarrollar una profesión con propósito.
                             Un recorrido profundo de desarrollo humano y práctica profesional del coaching, avalado internacionalmente con estándares Quality Program (Los más altos a nivel global) diseñado para formar coaches preparados para acompañar procesos de transformación y responder efectivamente a la creciente demanda laboral.
                         </p>
                     </div>
 
-                    <div class="reveal delay-300 group p-7 bg-slate-50 hover:bg-white rounded-3xl border border-slate-200/80 hover:border-blue-300 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300">
-                        <div class="w-12 h-12 rounded-2xl bg-obsidian group-hover:bg-blue-600 text-white flex items-center justify-center text-xl mb-5 shadow-md transition-colors duration-300">
+                    <div class="reveal delay-300 group p-7 bg-white rounded-3xl border border-stone-200/80 hover:border-gold-400/70 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300">
+                        <div class="w-12 h-12 rounded-2xl bg-espresso group-hover:bg-gold-metallic text-gold-400 group-hover:text-espresso flex items-center justify-center text-xl mb-5 shadow-md transition-all duration-300">
                             <i class="fa-solid fa-gears"></i>
                         </div>
-                        <h3 class="font-bold text-slate-900 text-lg mb-2.5">Coaching Empresarial</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed">
+                        <h3 class="font-bold text-espresso text-lg mb-2.5">Coaching Empresarial</h3>
+                        <p class="text-sm text-stone-600 leading-relaxed">
                             Impulso el crecimiento y el bienestar de las organizaciones a través de la transformación de su cultura.
                             Mi trabajo conecta dos dimensiones que no deberían estar separadas: el crecimiento del negocio y el bienestar de quienes lo construyen.
                             Una empresa no puede crecer de manera sostenible si las personas que la integran no crecen con ella.
@@ -445,12 +464,12 @@
                         </p>
                     </div>
 
-                    <div class="reveal delay-400 group p-7 bg-slate-50 hover:bg-white rounded-3xl border border-slate-200/80 hover:border-blue-300 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300">
-                        <div class="w-12 h-12 rounded-2xl bg-obsidian group-hover:bg-blue-600 text-white flex items-center justify-center text-xl mb-5 shadow-md transition-colors duration-300">
+                    <div class="reveal delay-400 group p-7 bg-white rounded-3xl border border-stone-200/80 hover:border-gold-400/70 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300">
+                        <div class="w-12 h-12 rounded-2xl bg-espresso group-hover:bg-gold-metallic text-gold-400 group-hover:text-espresso flex items-center justify-center text-xl mb-5 shadow-md transition-all duration-300">
                             <i class="fa-solid fa-trophy"></i>
                         </div>
-                        <h3 class="font-bold text-slate-900 text-lg mb-2.5">Mentoría para Coaches Profesionales</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed">
+                        <h3 class="font-bold text-espresso text-lg mb-2.5">Mentoría para Coaches Profesionales</h3>
+                        <p class="text-sm text-stone-600 leading-relaxed">
                             Acompañamiento para convertir tu certificación en tu Profesión.
                             Un espacio para fortalecer tus competencias como Coach, revisar tus conversaciones, incorporar nuevos recursos y dinámicas, desarrollar la confianza necesaria para ejercer profesionalmente y construir tu propio camino como coach.
                         </p>
@@ -462,23 +481,23 @@
     </section>
 
     <!-- Servicios -->
-    <section id="servicios" class="py-24 bg-slate-100/80 text-slate-900 relative border-y border-slate-200">
+    <section id="servicios" class="py-24 bg-sand text-espresso relative border-y border-gold-200/60">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="reveal text-center max-w-3xl mx-auto mb-16">
-                <span class="text-blue-700 font-bold uppercase tracking-wider text-xs px-4 py-1.5 bg-blue-50 rounded-full border border-blue-200">Profundizando en mis servicios</span>
-                <h2 class="text-3xl sm:text-4xl font-extrabold mt-4 mb-4 text-slate-900 tracking-tight">Coaching 1 a 1 – Coaching Empresarial – Formación de Coaching</h2>
+                <span class="text-gold-600 font-bold uppercase tracking-wider text-xs px-4 py-1.5 bg-gold-100 rounded-full border border-gold-300/60">Profundizando en mis servicios</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-4 mb-4 text-espresso tracking-tight">Coaching 1 a 1 – Coaching Empresarial – Formación de Coaching</h2>
             </div>
 
             <div class="grid md:grid-cols-3 gap-8 items-stretch">
                 
                 <!-- Service 1 -->
-                <div class="reveal delay-100 bg-white border border-slate-200 rounded-3xl p-8 hover:border-blue-400 transition-all duration-300 flex flex-col justify-between hover:-translate-y-2 shadow-sm hover:shadow-2xl">
+                <div class="reveal delay-100 bg-white border border-stone-200/90 rounded-3xl p-8 hover:border-gold-400 transition-all duration-300 flex flex-col justify-between hover:-translate-y-2 shadow-sm hover:shadow-2xl">
                     <div>
-                        <div class="w-14 h-14 rounded-2xl bg-blue-50 text-blue-600 flex items-center justify-center text-2xl mb-6 border border-blue-100">
+                        <div class="w-14 h-14 rounded-2xl bg-gold-50 text-gold-600 flex items-center justify-center text-2xl mb-6 border border-gold-200">
                             <i class="fa-solid fa-user-tie"></i>
                         </div>
-                        <h3 class="text-2xl font-extrabold mb-4 text-slate-900">Coaching 1 a 1</h3>
-                        <div class="space-y-3 text-slate-600 text-sm leading-relaxed mb-8">
+                        <h3 class="font-serif text-2xl font-bold mb-4 text-espresso">Coaching 1 a 1</h3>
+                        <div class="space-y-3 text-stone-600 text-sm leading-relaxed mb-8">
                             <p>Una conversación de coaching puede cambiar la forma en la que te mirás y construís tu vida.</p>
                             <p>Hay momentos en los que sabemos que algo tiene que cambiar, pero no encontramos la manera de hacerlo.</p>
                             <p>Necesitamos poder mirar lo que está pasando desde un lugar diferente.</p>
@@ -490,22 +509,22 @@
                             <p>Si sentís que hay algo en tu vida que querés cambiar o lograr, pero no estás pudiendo todavía, quizás sea momento de que conversemos.</p>
                         </div>
                     </div>
-                    <a href="#contacto" onclick="selectService('Coaching 1 a 1')" class="block text-center w-full py-3.5 px-4 rounded-xl border-2 border-obsidian text-obsidian hover:bg-obsidian hover:text-white font-bold text-sm transition-all duration-300">
+                    <a href="#contacto" onclick="selectService('Coaching 1 a 1')" class="block text-center w-full py-3.5 px-4 rounded-xl border-2 border-espresso text-espresso hover:bg-espresso hover:text-gold-300 font-bold text-sm transition-all duration-300">
                         Consultar Disponibilidad
                     </a>
                 </div>
 
-                <!-- Service 2 (Featured Dark Card) -->
-                <div class="reveal delay-200 bg-obsidian text-white border border-blue-500/40 rounded-3xl p-8 transition-all duration-300 flex flex-col justify-between relative shadow-2xl shadow-slate-900/30 hover:-translate-y-2 md:scale-[1.03] my-2 md:my-0">
-                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-gradient-to-r from-blue-600 to-blue-500 text-white text-xs font-extrabold uppercase tracking-wider px-4 py-1.5 rounded-full shadow-lg">
+                <!-- Service 2 (Featured Dark Espresso & Gold Card) -->
+                <div class="reveal delay-200 bg-espresso text-white border-2 border-gold-400/70 rounded-3xl p-8 transition-all duration-300 flex flex-col justify-between relative shadow-2xl shadow-stone-900/35 hover:-translate-y-2 md:scale-[1.03] my-2 md:my-0">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-gold-metallic text-espresso text-xs font-extrabold uppercase tracking-wider px-4 py-1.5 rounded-full shadow-lg">
                         Más Solicitado
                     </div>
                     <div>
-                        <div class="w-14 h-14 rounded-2xl bg-blue-600 text-white flex items-center justify-center text-2xl mb-6 shadow-lg shadow-blue-600/30">
+                        <div class="w-14 h-14 rounded-2xl bg-gold-metallic text-espresso flex items-center justify-center text-2xl mb-6 shadow-lg shadow-gold-500/30">
                             <i class="fa-solid fa-people-group"></i>
                         </div>
-                        <h3 class="text-2xl font-extrabold mb-4 text-white">Coaching Empresarial</h3>
-                        <div class="space-y-3 text-slate-300 text-sm leading-relaxed mb-8">
+                        <h3 class="font-serif text-2xl font-bold mb-4 text-ivory">Coaching Empresarial</h3>
+                        <div class="space-y-3 text-stone-300 text-sm leading-relaxed mb-8">
                             <p>Las organizaciones cambian cuando las personas que las componen, cambian las conversaciones que sostienen y las formas en las que trabajan juntas.</p>
                             <p>Por eso, mi propuesta de Coaching Empresarial parte de una mirada integral: intervenir sobre la cultura, los comportamientos y las dinámicas que están determinando los resultados actuales de la organización.</p>
                             <p>Acompaño a dueños, directivos, líderes y equipos que necesitan transformar la manera en la que trabajan para alcanzar objetivos sin precedentes, concretos y sostenibles.</p>
@@ -514,36 +533,36 @@
                             <p>Por eso, cuando una organización necesita crecer, mejorar su productividad, fortalecer sus equipos, profesionalizar su liderazgo o alcanzar nuevos objetivos, no alcanza con incorporar procedimientos. Necesitamos transformación cultural.</p>
                             <p>El objetivo no es generar cambios aislados ni motivación momentánea.</p>
                             <p>Buscamos que las nuevas formas de pensar y relacionarse se traduzcan en nuevos comportamientos, y que esos comportamientos produzcan resultados que puedan observarse, medirse, sostenerse y escalarse.</p>
-                            <p class="font-bold text-amber-300 pt-1">
+                            <p class="font-bold text-gold-300 pt-1">
                                 NO SE TRATA DE CAMBIAR PERSONAS. SE TRATA DE CAMBIAR LA MANERA EN LA QUE LAS PERSONAS TRABAJAN JUNTAS.
                             </p>
                         </div>
                     </div>
-                    <a href="#contacto" onclick="selectService('Coaching Empresarial')" class="block text-center w-full py-3.5 px-4 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-sm transition-all duration-300 shadow-lg shadow-blue-600/30">
+                    <a href="#contacto" onclick="selectService('Coaching Empresarial')" class="block text-center w-full py-3.5 px-4 rounded-xl bg-gold-metallic text-espresso font-extrabold text-sm transition-all duration-300 shadow-lg shadow-gold-500/25">
                         Solicitar entrevista
                     </a>
                 </div>
 
                 <!-- Service 3 -->
-                <div class="reveal delay-300 bg-white border border-slate-200 rounded-3xl p-8 hover:border-blue-400 transition-all duration-300 flex flex-col justify-between hover:-translate-y-2 shadow-sm hover:shadow-2xl">
+                <div class="reveal delay-300 bg-white border border-stone-200/90 rounded-3xl p-8 hover:border-gold-400 transition-all duration-300 flex flex-col justify-between hover:-translate-y-2 shadow-sm hover:shadow-2xl">
                     <div>
-                        <div class="w-14 h-14 rounded-2xl bg-blue-50 text-blue-600 flex items-center justify-center text-2xl mb-6 border border-blue-100">
+                        <div class="w-14 h-14 rounded-2xl bg-gold-50 text-gold-600 flex items-center justify-center text-2xl mb-6 border border-gold-200">
                             <i class="fa-solid fa-chalkboard-user"></i>
                         </div>
-                        <h3 class="text-2xl font-extrabold mb-4 text-slate-900">Formación como Coach Profesional</h3>
-                        <div class="space-y-4 text-slate-600 text-sm leading-relaxed mb-8">
+                        <h3 class="font-serif text-2xl font-bold mb-4 text-espresso">Formación como Coach Profesional</h3>
+                        <div class="space-y-4 text-stone-600 text-sm leading-relaxed mb-8">
                             <p>Son 12 módulos formativos de desarrollo humano basados en Coaching Ontológico, diseñados para que puedas incorporar conocimientos, herramientas y competencias que impacten primero en tu propia vida y luego en tu capacidad de acompañar a otras personas.</p>
                             <p>A esto se suma 1 cuatrimestre de práctica profesionalizante opcional, para quienes elijan avanzar hacia la certificación internacional.</p>
-                            <p class="font-bold text-slate-900">UNA FORMACIÓN QUE EMPIEZA EN VOS</p>
+                            <p class="font-bold text-espresso">UNA FORMACIÓN QUE EMPIEZA EN VOS</p>
                             <p>La formación integra dos dimensiones que consideramos inseparables:</p>
                             <p>Tu propio proceso de desarrollo humano y La adquisición de competencias para ejercer profesionalmente el coaching.</p>
                             <p>Recursos de vanguardia para un mundo continuamente cambiante y cada vez más desafiante.</p>
-                            <p class="font-bold text-slate-900">OBJETIVO:</p>
-                            <p class="font-semibold text-slate-800">Formarte para rediseñar tu vida y para intervenir profesionalmente con herramientas prácticas y certificadas.</p>
-                            <p class="font-semibold text-blue-700">El 100% de quienes cursaron con nosotros aseguran un antes y un después en su vida.</p>
+                            <p class="font-bold text-espresso">OBJETIVO:</p>
+                            <p class="font-semibold text-stone-800">Formarte para rediseñar tu vida y para intervenir profesionalmente con herramientas prácticas y certificadas.</p>
+                            <p class="font-semibold text-gold-600">El 100% de quienes cursaron con nosotros aseguran un antes y un después en su vida.</p>
                         </div>
                     </div>
-                    <a href="#contacto" onclick="selectService('Formación como Coach Profesional')" class="block text-center w-full py-3.5 px-4 rounded-xl border-2 border-obsidian text-obsidian hover:bg-obsidian hover:text-white font-bold text-sm transition-all duration-300">
+                    <a href="#contacto" onclick="selectService('Formación como Coach Profesional')" class="block text-center w-full py-3.5 px-4 rounded-xl border-2 border-espresso text-espresso hover:bg-espresso hover:text-gold-300 font-bold text-sm transition-all duration-300">
                         Solicitar Propuesta
                     </a>
                 </div>
@@ -553,86 +572,86 @@
     </section>
 
     <!-- Testimonios / Casos de Éxito -->
-    <section id="testimonios" class="py-24 bg-white">
+    <section id="testimonios" class="py-24 bg-ivory">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="reveal text-center max-w-3xl mx-auto mb-16">
-                <span class="text-blue-700 font-bold uppercase tracking-wider text-xs px-4 py-1.5 bg-blue-50 rounded-full border border-blue-200">Casos de Éxito</span>
-                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-4 mb-4 tracking-tight">Lo que Dicen mis clientes</h2>
-                <p class="text-slate-600 text-base">Historias reales de Directores de Empresa, Alumnos y Clientes 1 a 1.</p>
+                <span class="text-gold-600 font-bold uppercase tracking-wider text-xs px-4 py-1.5 bg-gold-100 rounded-full border border-gold-300/60">Casos de Éxito</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-espresso mt-4 mb-4 tracking-tight">Lo que Dicen mis clientes</h2>
+                <p class="text-stone-600 text-base">Historias reales de Directores de Empresa, Alumnos y Clientes 1 a 1.</p>
             </div>
 
             <div class="grid md:grid-cols-3 gap-8">
                 
                 <!-- Testimonial 1: Melania Gisondi -->
-                <div class="reveal delay-100 bg-slate-50 hover:bg-white p-8 rounded-3xl border border-slate-200/80 hover:border-blue-200 flex flex-col justify-between shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 relative">
-                    <i class="fa-solid fa-quote-right text-4xl text-blue-100 absolute top-6 right-6"></i>
+                <div class="reveal delay-100 bg-white p-8 rounded-3xl border border-stone-200/80 hover:border-gold-400/70 flex flex-col justify-between shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 relative">
+                    <i class="fa-solid fa-quote-right text-4xl text-gold-100 absolute top-6 right-6"></i>
                     <div>
-                        <div class="flex text-amber-500 mb-5 text-sm gap-0.5">
+                        <div class="flex text-gold-400 mb-5 text-sm gap-0.5">
                             <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
                         </div>
-                        <p class="text-slate-700 italic text-sm leading-relaxed mb-6 relative z-10">
+                        <p class="text-stone-700 italic text-sm leading-relaxed mb-6 relative z-10">
                             "El coaching empresarial en nuestra empresa fue un antes y un después. Tanto es así que, contratamos a Pablo por un trimestre y al finalizar le pedimos que se quede con nosotros como parte del staff estable de nuestra empresa.<br><br>
                             A los 6 meses de trabajo habíamos triplicado nuestros resultados.<br><br>
                             Muchas gracias a Pablo, que vino a trabajar codo a codo con nosotros: nos brindó toda su experiencia de manera super cercana, acompañándonos paso a paso tanto a los dueños como a todo el equipo de ventas directamente en el día a día."
                         </p>
                     </div>
-                    <div class="flex items-center gap-4 pt-4 border-t border-slate-200/70">
-                        <div class="w-11 h-11 rounded-full bg-obsidian text-white font-bold flex items-center justify-center text-sm shadow-sm">
+                    <div class="flex items-center gap-4 pt-4 border-t border-stone-200/70">
+                        <div class="w-11 h-11 rounded-full bg-espresso text-gold-300 font-bold flex items-center justify-center text-sm shadow-sm border border-gold-400/40">
                             MG
                         </div>
                         <div>
-                            <h4 class="font-bold text-slate-900 text-sm">Melania Gisondi</h4>
-                            <p class="text-xs text-slate-500">Fundadora de Automobili Group</p>
+                            <h4 class="font-bold text-espresso text-sm">Melania Gisondi</h4>
+                            <p class="text-xs text-stone-500">Fundadora de Automobili Group</p>
                         </div>
                     </div>
                 </div>
 
                 <!-- Testimonial 2: Martín Gimenez -->
-                <div class="reveal delay-200 bg-slate-50 hover:bg-white p-8 rounded-3xl border border-slate-200/80 hover:border-blue-200 flex flex-col justify-between shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 relative">
-                    <i class="fa-solid fa-quote-right text-4xl text-blue-100 absolute top-6 right-6"></i>
+                <div class="reveal delay-200 bg-white p-8 rounded-3xl border border-stone-200/80 hover:border-gold-400/70 flex flex-col justify-between shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 relative">
+                    <i class="fa-solid fa-quote-right text-4xl text-gold-100 absolute top-6 right-6"></i>
                     <div>
-                        <div class="flex text-amber-500 mb-5 text-sm gap-0.5">
+                        <div class="flex text-gold-400 mb-5 text-sm gap-0.5">
                             <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
                         </div>
-                        <p class="text-slate-700 italic text-sm leading-relaxed mb-6 relative z-10">
+                        <p class="text-stone-700 italic text-sm leading-relaxed mb-6 relative z-10">
                             "Tenía muchas ganas de comenzar un nuevo camino en mi mundo y en mi presente. Construir nuevas alternativas de vida que me llevaran a sentirme pleno en lo que elijo para mí.<br><br>
                             Y gracias a la recomendación de una gran amiga (también me permito tomar la posta y ser yo quien ahora se los recomiende) llegué a Full Coaching y me formé con Pablo.<br><br>
                             Honestamente, la calidad de sus docentes, el compromiso en el dictado de cada una de las clases y la seriedad en el programa de capacitación, hacen que sea una formación de excelencia. Cada nueva clase brinda valiosas herramientas con las que no sólo puedo revisarme, sino además, con las que incrementé mi poder personal y experimenté una gran mejora en la relación con mi entorno.<br><br>
                             Feliz de recibir semejante cúmulo de conocimientos. ¡Súper recomendado! Gracias por tanto!"
                         </p>
                     </div>
-                    <div class="flex items-center gap-4 pt-4 border-t border-slate-200/70">
-                        <div class="w-11 h-11 rounded-full bg-blue-600 text-white font-bold flex items-center justify-center text-sm shadow-sm">
+                    <div class="flex items-center gap-4 pt-4 border-t border-stone-200/70">
+                        <div class="w-11 h-11 rounded-full bg-gold-metallic text-espresso font-extrabold flex items-center justify-center text-sm shadow-sm">
                             MG
                         </div>
                         <div>
-                            <h4 class="font-bold text-slate-900 text-sm">Martín Gimenez</h4>
-                            <p class="text-xs text-slate-500">Abogado</p>
+                            <h4 class="font-bold text-espresso text-sm">Martín Gimenez</h4>
+                            <p class="text-xs text-stone-500">Abogado</p>
                         </div>
                     </div>
                 </div>
 
                 <!-- Testimonial 3: Belu Alvarez -->
-                <div class="reveal delay-300 bg-slate-50 hover:bg-white p-8 rounded-3xl border border-slate-200/80 hover:border-blue-200 flex flex-col justify-between shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 relative">
-                    <i class="fa-solid fa-quote-right text-4xl text-blue-100 absolute top-6 right-6"></i>
+                <div class="reveal delay-300 bg-white p-8 rounded-3xl border border-stone-200/80 hover:border-gold-400/70 flex flex-col justify-between shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 relative">
+                    <i class="fa-solid fa-quote-right text-4xl text-gold-100 absolute top-6 right-6"></i>
                     <div>
-                        <div class="flex text-amber-500 mb-5 text-sm gap-0.5">
+                        <div class="flex text-gold-400 mb-5 text-sm gap-0.5">
                             <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
                         </div>
-                        <p class="text-slate-700 italic text-sm leading-relaxed mb-6 relative z-10">
+                        <p class="text-stone-700 italic text-sm leading-relaxed mb-6 relative z-10">
                             "Conversar 1 a 1 con Pablo, para mí fue una transformación.<br><br>
                             Pude encontrarme con creencias que me limitaban en mi día a día, pude reencontrarme conmigo misma desde el disfrute y eso me llevó a ver nuevas posibilidades para mí, mis metas y mis relaciones!<br><br>
                             Gracias Pablo porque fue un espacio súper enriquecedor, de introspección y tu acompañamiento desde la escucha fue de mucho desafío y calidez!<br><br>
                             ¡Lo recomiendo al 100%! 🔥"
                         </p>
                     </div>
-                    <div class="flex items-center gap-4 pt-4 border-t border-slate-200/70">
-                        <div class="w-11 h-11 rounded-full bg-obsidian text-white font-bold flex items-center justify-center text-sm shadow-sm">
+                    <div class="flex items-center gap-4 pt-4 border-t border-stone-200/70">
+                        <div class="w-11 h-11 rounded-full bg-espresso text-gold-300 font-bold flex items-center justify-center text-sm shadow-sm border border-gold-400/40">
                             BA
                         </div>
                         <div>
-                            <h4 class="font-bold text-slate-900 text-sm">Belu Alvarez</h4>
-                            <p class="text-xs text-slate-500">RRHH</p>
+                            <h4 class="font-bold text-espresso text-sm">Belu Alvarez</h4>
+                            <p class="text-xs text-stone-500">RRHH</p>
                         </div>
                     </div>
                 </div>
@@ -641,49 +660,49 @@
         </div>
     </section>
 
-    <!-- Contacto / Formulario (Dark Executive Closing) -->
-    <section id="contacto" class="py-24 bg-obsidian bg-grid-dark text-white relative overflow-hidden">
-        <div class="absolute top-0 right-0 w-[400px] h-[400px] bg-blue-600/20 rounded-full blur-[120px] pointer-events-none animate-aurora"></div>
+    <!-- Contacto / Formulario (Dark Espresso & Gold Closing) -->
+    <section id="contacto" class="py-24 bg-espresso bg-grid-dark text-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-[420px] h-[420px] bg-gold-500/20 rounded-full blur-[130px] pointer-events-none animate-aurora"></div>
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="grid lg:grid-cols-12 gap-12 items-center">
                 
                 <!-- Info Column -->
                 <div class="lg:col-span-5 space-y-6 reveal-left">
-                    <span class="text-blue-300 font-bold uppercase tracking-wider text-xs px-4 py-1.5 bg-white/5 rounded-full border border-white/15">Contacto Directo</span>
-                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight leading-tight">Trabajemos juntos para crear una nueva realidad que te haga sentido</h2>
-                    <p class="text-slate-300 text-base leading-relaxed">
+                    <span class="text-gold-300 font-bold uppercase tracking-wider text-xs px-4 py-1.5 bg-gold-400/10 rounded-full border border-gold-400/30">Contacto Directo</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-ivory tracking-tight leading-tight">Trabajemos juntos para crear una nueva realidad que te haga sentido</h2>
+                    <p class="text-stone-300 text-base leading-relaxed">
                         Completa el formulario para solicitar una entrevista inicial gratuita de 20 minutos. Hablaremos sobre tu situación actual y sobre cómo podemos trabajar juntos para crear tu realidad deseada.
                     </p>
 
                     <div class="space-y-4 pt-4">
-                        <div class="flex items-center gap-4 bg-white/5 border border-white/10 p-4 rounded-2xl backdrop-blur-sm">
-                            <div class="w-11 h-11 rounded-xl bg-blue-600/20 border border-blue-500/30 text-blue-400 flex items-center justify-center text-lg">
+                        <div class="flex items-center gap-4 bg-white/5 border border-gold-400/20 p-4 rounded-2xl backdrop-blur-sm">
+                            <div class="w-11 h-11 rounded-xl bg-gold-400/15 border border-gold-400/30 text-gold-300 flex items-center justify-center text-lg">
                                 <i class="fa-solid fa-envelope"></i>
                             </div>
                             <div>
-                                <p class="text-xs text-slate-400">Correo Electrónico</p>
-                                <p class="font-bold text-white text-sm">pabloblestchercoach@gmail.com</p>
+                                <p class="text-xs text-stone-400">Correo Electrónico</p>
+                                <p class="font-bold text-ivory text-sm">pabloblestchercoach@gmail.com</p>
                             </div>
                         </div>
 
-                        <div class="flex items-center gap-4 bg-white/5 border border-white/10 p-4 rounded-2xl backdrop-blur-sm">
+                        <div class="flex items-center gap-4 bg-white/5 border border-gold-400/20 p-4 rounded-2xl backdrop-blur-sm">
                             <div class="w-11 h-11 rounded-xl bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 flex items-center justify-center text-lg">
                                 <i class="fa-brands fa-whatsapp"></i>
                             </div>
                             <div>
-                                <p class="text-xs text-slate-400">WhatsApp Directo</p>
-                                <p class="font-bold text-white text-sm">+54 9 11 3766-9150</p>
+                                <p class="text-xs text-stone-400">WhatsApp Directo</p>
+                                <p class="font-bold text-ivory text-sm">+54 9 11 3766-9150</p>
                             </div>
                         </div>
 
-                        <div class="flex items-center gap-4 bg-white/5 border border-white/10 p-4 rounded-2xl backdrop-blur-sm">
-                            <div class="w-11 h-11 rounded-xl bg-blue-600/20 border border-blue-500/30 text-blue-400 flex items-center justify-center text-lg">
+                        <div class="flex items-center gap-4 bg-white/5 border border-gold-400/20 p-4 rounded-2xl backdrop-blur-sm">
+                            <div class="w-11 h-11 rounded-xl bg-gold-400/15 border border-gold-400/30 text-gold-300 flex items-center justify-center text-lg">
                                 <i class="fa-solid fa-location-dot"></i>
                             </div>
                             <div>
-                                <p class="text-xs text-slate-400">Ubicación</p>
-                                <p class="font-bold text-white text-sm">Buenos Aires, Argentina (Atención Global Online)</p>
+                                <p class="text-xs text-stone-400">Ubicación</p>
+                                <p class="font-bold text-ivory text-sm">Buenos Aires, Argentina (Atención Global Online)</p>
                             </div>
                         </div>
                     </div>
@@ -691,24 +710,24 @@
 
                 <!-- SOLICITAR DIAGNÓSTICO -->
                 <div class="lg:col-span-7 reveal-right delay-100">
-                    <div class="bg-white text-slate-900 p-8 sm:p-10 rounded-3xl shadow-2xl border border-white/20">
-                        <h3 class="text-2xl font-extrabold text-slate-900 mb-6">Solicitar una entrevista inicial</h3>
+                    <div class="bg-ivory text-espresso p-8 sm:p-10 rounded-3xl shadow-2xl border border-gold-300/40">
+                        <h3 class="font-serif text-2xl font-bold text-espresso mb-6">Solicitar una entrevista inicial</h3>
                         
                         <form id="contact-form" onsubmit="handleFormSubmit(event)" class="space-y-4">
                             <div class="grid sm:grid-cols-2 gap-4">
                                 <div>
-                                    <label class="block text-xs font-bold text-slate-700 mb-1.5">Nombre Completo *</label>
-                                    <input type="text" id="nombre" required placeholder="Ej: Roberto Gómez" class="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 text-slate-900 text-sm focus:outline-none focus:bg-white focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 transition-all">
+                                    <label class="block text-xs font-bold text-stone-700 mb-1.5">Nombre Completo *</label>
+                                    <input type="text" id="nombre" required placeholder="Ej: Roberto Gómez" class="w-full bg-white border border-stone-300 rounded-xl px-4 py-3 text-espresso text-sm focus:outline-none focus:border-gold-500 focus:ring-2 focus:ring-gold-400/25 transition-all">
                                 </div>
                                 <div>
-                                    <label class="block text-xs font-bold text-slate-700 mb-1.5">Teléfono / WhatsApp *</label>
-                                    <input type="tel" id="telefono" required placeholder="+54 9 11..." class="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 text-slate-900 text-sm focus:outline-none focus:bg-white focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 transition-all">
+                                    <label class="block text-xs font-bold text-stone-700 mb-1.5">Teléfono / WhatsApp *</label>
+                                    <input type="tel" id="telefono" required placeholder="+54 9 11..." class="w-full bg-white border border-stone-300 rounded-xl px-4 py-3 text-espresso text-sm focus:outline-none focus:border-gold-500 focus:ring-2 focus:ring-gold-400/25 transition-all">
                                 </div>
                             </div>
 
                             <div>
-                                <label class="block text-xs font-bold text-slate-700 mb-1.5">Servicio de Interés</label>
-                                <select id="service-select" class="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 text-slate-900 text-sm focus:outline-none focus:bg-white focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 transition-all">
+                                <label class="block text-xs font-bold text-stone-700 mb-1.5">Servicio de Interés</label>
+                                <select id="service-select" class="w-full bg-white border border-stone-300 rounded-xl px-4 py-3 text-espresso text-sm focus:outline-none focus:border-gold-500 focus:ring-2 focus:ring-gold-400/25 transition-all">
                                     <option value="Formación como Coach Profesional" selected>Formación como Coach Profesional</option>
                                     <option value="Coaching 1 a 1">Coaching 1 a 1</option>
                                     <option value="Coaching Empresarial">Coaching Empresarial</option>
@@ -716,11 +735,11 @@
                             </div>
 
                             <div>
-                                <label class="block text-xs font-bold text-slate-700 mb-1.5">¿Qué te motiva a solicitar servicios de Coaching?</label>
-                                <textarea id="mensaje" rows="4" placeholder="Contame puntualmente cuál es tu situación actual y qué te gustaría trabajar/lograr..." class="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 text-slate-900 text-sm focus:outline-none focus:bg-white focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 transition-all"></textarea>
+                                <label class="block text-xs font-bold text-stone-700 mb-1.5">¿Qué te motiva a solicitar servicios de Coaching?</label>
+                                <textarea id="mensaje" rows="4" placeholder="Contame puntualmente cuál es tu situación actual y qué te gustaría trabajar/lograr..." class="w-full bg-white border border-stone-300 rounded-xl px-4 py-3 text-espresso text-sm focus:outline-none focus:border-gold-500 focus:ring-2 focus:ring-gold-400/25 transition-all"></textarea>
                             </div>
 
-                            <button type="submit" class="w-full bg-obsidian hover:bg-blue-600 text-white font-bold py-4 px-4 rounded-xl shadow-lg hover:shadow-blue-600/30 hover:-translate-y-0.5 transition-all duration-300 text-sm sm:text-base flex items-center justify-center gap-2.5 text-center whitespace-normal sm:whitespace-nowrap">
+                            <button type="submit" class="w-full bg-espresso hover:bg-charcoal text-gold-300 border border-gold-400/40 font-extrabold py-4 px-4 rounded-xl shadow-lg hover:shadow-gold-500/20 hover:-translate-y-0.5 transition-all duration-300 text-sm sm:text-base flex items-center justify-center gap-2.5 text-center whitespace-normal sm:whitespace-nowrap">
                                 <i class="fa-brands fa-whatsapp text-xl text-emerald-400 shrink-0"></i>
                                 <span>Enviar Consulta por WhatsApp</span>
                             </button>
@@ -738,13 +757,13 @@
     </section>
 
     <!-- Footer -->
-    <footer class="bg-obsidian text-slate-400 py-8 border-t border-white/10 text-sm">
+    <footer class="bg-espresso text-stone-400 py-8 border-t border-gold-400/15 text-sm">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex flex-col md:flex-row justify-between items-center gap-4">
-                <p class="text-xs text-slate-400">
+                <p class="text-xs text-stone-400">
                     © 2026 Pablo Blestcher. Todos los derechos reservados.
                 </p>
-                <p class="text-xs text-slate-500">Buenos Aires, Argentina • Atención Global Online</p>
+                <p class="text-xs text-stone-500">Buenos Aires, Argentina • Atención Global Online</p>
             </div>
         </div>
     </footer>
